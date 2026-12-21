@@ -1,0 +1,13 @@
+# 3ds Max / temporary files
+*.max
+*.max~
+*.bak
+*.autosave
+*.tmp
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
